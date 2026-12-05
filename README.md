@@ -1,4 +1,4 @@
-# Naologic — Work Order Schedule Timeline
+# Work Schedule Timeline
 
 An Angular 17 application for visualising and managing work orders across multiple work centres on an interactive Gantt-style timeline.
 
